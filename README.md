@@ -12,15 +12,15 @@ I’m interested in agentic interfaces, systems that compound through automation
 
 ## Selected projects
 
-- **[Rapid Prototyping with AI](https://github.com/klubieniecki/rapidprototypingwithai)** [![Stars on Rapid Prototyping with AI](https://img.shields.io/github/stars/klubieniecki/rapidprototypingwithai?style=flat&color=gold)](https://github.com/klubieniecki/rapidprototypingwithai/stargazers) — An [interactive workshop deck](https://rapidprototypingwithai.vercel.app/) on taking an idea to a testable prototype with AI tools.
-- **[Brium Board](https://github.com/klubieniecki/brium-board)** [![Stars on Brium Board](https://img.shields.io/github/stars/klubieniecki/brium-board?style=flat&color=gold)](https://github.com/klubieniecki/brium-board/stargazers) — A 3D-printable stencil for cutting a balance board from a single sheet of plywood. Some building happens away from a screen.
+- **[Rapid Prototyping with AI](https://github.com/klubieniecki/rapidprototypingwithai)** [![Stars on Rapid Prototyping with AI](https://img.shields.io/github/stars/klubieniecki/rapidprototypingwithai?style=flat&color=gold)](https://github.com/klubieniecki/rapidprototypingwithai/stargazers) — [Hands-on workshop](https://rapidprototypingwithai.vercel.app/) for turning a rough product idea into a clickable prototype with AI.
+- **[Brium Board](https://github.com/klubieniecki/brium-board)** [![Stars on Brium Board](https://img.shields.io/github/stars/klubieniecki/brium-board?style=flat&color=gold)](https://github.com/klubieniecki/brium-board/stargazers) — 3D-printable stencil for tracing all four corners of a balance board on a single 2 × 2 ft sheet of plywood.
 
 More independent projects, including Truffle and Reelhouse, are on [my website](https://www.kylelubieniecki.com/).
 
 ## Open-source contributions
 
-- **[Printing Press Library](https://github.com/mvanhorn/printing-press-library)** [![Stars on Printing Press Library](https://img.shields.io/github/stars/mvanhorn/printing-press-library?style=flat&color=gold)](https://github.com/mvanhorn/printing-press-library/stargazers) — I built a CLI that lets agents search public Ashby job boards without an API key. [Merged in #1807](https://github.com/mvanhorn/printing-press-library/pull/1807).
-- **[EspDesktop](https://github.com/jtenniswood/espdesktop)** [![Stars on EspDesktop](https://img.shields.io/github/stars/jtenniswood/espdesktop?style=flat&color=gold)](https://github.com/jtenniswood/espdesktop/stargazers) — I opened pull requests to [search Granola notes from a touchscreen](https://github.com/jtenniswood/espdesktop/pull/703) and [choose a button’s app icon without changing its action](https://github.com/jtenniswood/espdesktop/pull/704).
+- **[Printing Press Library](https://github.com/mvanhorn/printing-press-library)** [![Stars on Printing Press Library](https://img.shields.io/github/stars/mvanhorn/printing-press-library?style=flat&color=gold)](https://github.com/mvanhorn/printing-press-library/stargazers) — Ashby CLI that syncs public job postings to SQLite for offline full-text search. [Merged in #1807](https://github.com/mvanhorn/printing-press-library/pull/1807).
+- **[EspDesktop](https://github.com/jtenniswood/espdesktop)** [![Stars on EspDesktop](https://img.shields.io/github/stars/jtenniswood/espdesktop?style=flat&color=gold)](https://github.com/jtenniswood/espdesktop/stargazers) — [One-tap shortcuts for searching and creating Granola notes](https://github.com/jtenniswood/espdesktop/pull/703) and [app icons you can swap without remapping a button](https://github.com/jtenniswood/espdesktop/pull/704) (open PRs).
 
 [See all my pull requests to other public projects](https://github.com/search?q=is%3Apr+is%3Apublic+author%3Aklubieniecki+-user%3Aklubieniecki&type=pullrequests).
 
